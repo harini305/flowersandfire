@@ -1,0 +1,116 @@
+{
+  "_source": "Verbatim from flowersandfire.yoga, crawled 11 Dec 2026. Timetable transcribed from uploads/2026/12/Flowers-and-Fire-Schedule-New-Schedule-2025.png (week 7th December - 13th December). Typos kept as on the source.",
+  "brand": {
+    "name": "Flowers & Fire",
+    "logo_strap": "Flowers & Fire / Yoga Garden . Gili Air",
+    "seo_title": "Flowers & Fire Yoga Yoga – Gili Air",
+    "address": ["Jalan Mojo,", "Gili Indah,", "Pemenang,", "Kabupaten Lombok Utara,", "Nusa Tenggara Bar. 83352,", "Indonesia"],
+    "phone": "+62 822-6641-4021",
+    "email": "flowersandfireyoga@gmail.com",
+    "instagram": "https://www.instagram.com/flowersandfireyoga/",
+    "facebook": "https://www.facebook.com/flowersandfiregiliair/",
+    "tripadvisor": "https://www.tripadvisor.co.uk/Attraction_Review-g664667-d13984373-Reviews-Flowers_and_Fire_Yoga_Garden_Gili_Air-Gili_Air",
+    "maps": {
+      "yoga_garden": "https://maps.app.goo.gl/7LDA8aWgTMwYLi3J7",
+      "seaside": "https://maps.app.goo.gl/EBZUxzMZjGRFVY9Z8",
+      "embed_garden": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7894.781811166837!2d116.07236553522213!3d-8.363151456159407 (full src in raw/pages/find-us.html)",
+      "embed_seaside": "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3947.4241974597494!2d116.08116657495496!3d-8.359863784250114 (full src in raw/pages/find-us.html)"
+    },
+    "ratings": ["5/5 TripAvisor", "9.6/10 Booking Now", "5/5 Facebook"],
+    "press": "We are proud to announce we have been featured on Jetstar magazine’s top 15 holiday destinations for 2020."
+  },
+  "levels": {
+    "Level 1": "Mixed level - simpler sequences, beginner options, strong at times.",
+    "Open": "Open to all levels - dynamic strong with intermediate and advanced options",
+    "Relax": "Open to all levels - longer passive holds, slow, relaxing"
+  },
+  "pricing_idr": [
+    ["Drop in classes", "160,000 IDR"],
+    ["3 Class Pass", "425,000 IDR"],
+    ["4 Class Pass", "550,000 IDR"],
+    ["5 Class Pass", "670,000 IDR"],
+    ["10 Class Pass", "1,210,000 IDR"],
+    ["Daily Double", "300,000 IDR"],
+    ["Kitas Holder/Indonesian Citizen", "110,000 IDR"],
+    ["Gili Resident 10 Class Pass", "800,000 IDR"]
+  ],
+  "pricing_note": "Class passes can be used at both studios. * Workshop Special Pricing for Kitas Holder/WNI/Gili Residents",
+  "private_yoga": ["60 minutes 850,000 IDR one person. Each extra person 100,000 IDR", "90 minutes 1 150 000 IDR Each extra person 100,000 IDR"],
+  "timetable_week": "7th December - 13th December",
+  "timetable": {
+    "Monday": [
+      {"time": "7.00 - 8.00", "title": "Sunrise Flow", "theme": "Energy circulation", "level": "Open", "loc": "Seaside Yoga"},
+      {"time": "8.30 - 9.45", "title": "Vinyasa - Earth", "theme": "Base Foundation", "level": "Open", "loc": "Yoga Garden"},
+      {"time": "17.00 - 18.00", "title": "Sunset Vinyasa", "theme": "Resting into Back Body", "level": "Relax", "loc": "Seaside Yoga"}
+    ],
+    "Tuesday": [
+      {"time": "7.00 - 8.00", "title": "Sunrise Power Flow", "theme": "Activate and energize", "level": "Open", "loc": "Seaside Yoga"},
+      {"time": "8.30 - 9.45", "title": "Vinyasa - Water", "theme": "Hips Creativity", "level": "Open", "loc": "Yoga Garden"},
+      {"time": "17.00 - 18.00", "title": "Sunset Yin", "theme": "Tension Melting", "level": "Relax", "loc": "Seaside Yoga"}
+    ],
+    "Wednesday": [
+      {"time": "7.00 - 8.00", "title": "Sunrise Flow", "theme": "Drawing in ocean energy", "level": "Open", "loc": "Seaside Yoga"},
+      {"time": "8.30 - 9.45", "title": "Vinyasa - Fire", "theme": "Core Determination", "level": "Open", "loc": "Yoga Garden"},
+      {"time": "17.00 - 18.00", "title": "Sunset Yin", "theme": "Sinking into calm", "level": "Relax", "loc": "Seaside Yoga"},
+      {"time": "6.15 - 7.30 pm", "title": "Cacao Ceremony", "workshop": true, "price": "200k/*170k", "loc": "Seaside Yoga"}
+    ],
+    "Thursday": [
+      {"time": "7.00 - 8.00", "title": "Sunrise Yogalates", "theme": "Awakening your light", "level": "Open", "loc": "Seaside Yoga"},
+      {"time": "8.30 - 9.45", "title": "Vinyasa - Air", "theme": "Heart Expansion", "level": "Open", "loc": "Yoga Garden"},
+      {"time": "17.00 - 18.00", "title": "Sunset Yin Yang Flow", "theme": "Reset, recharge, re-energize", "level": "Open", "loc": "Seaside Yoga"},
+      {"time": "11.00am - 12.15 pm", "title": "Tension and Trauma Release", "workshop": true, "price": "200k/*170k", "loc": "Seaside Yoga"},
+      {"time": "3.30 - 4.30 pm", "title": "Sound Healing & Therapeutic Touch", "workshop": true, "price": "250k/*170k", "loc": "Seaside Yoga"}
+    ],
+    "Friday": [
+      {"time": "7.00 - 8.00", "title": "Sunrise Power Vinyasa", "theme": "Activated energy body, focused mind", "level": "Open", "loc": "Seaside Yoga"},
+      {"time": "8.30 - 9.45", "title": "Vinyasa - Ether", "theme": "Throat Expression", "level": "Open", "loc": "Yoga Garden"},
+      {"time": "17.00 - 18.00", "title": "Sunset Yin", "theme": "Release, rest and restore", "level": "Relax", "loc": "Seaside Yoga"},
+      {"time": "3.00 - 4.00 pm", "title": "Nervous System Reset", "workshop": true, "price": "200k/*170k", "loc": "Seaside Yoga"}
+    ],
+    "Saturday": [
+      {"time": "7.00 - 8.00", "title": "Sunrise Flow", "theme": "Awakening your light", "level": "Open", "loc": "Seaside Yoga"},
+      {"time": "8.30 - 9.45", "title": "Vinyasa - Light", "theme": "Third Eye Insight", "level": "Open", "loc": "Yoga Garden"},
+      {"time": "17.00 - 18.00", "title": "Sunset Yin", "theme": "Integrating the gifts of the week", "level": "Relax", "loc": "Seaside Yoga"},
+      {"time": "6.15 - 7.45 pm", "title": "Ecstatic Dance", "workshop": true, "price": "200k/*170k", "loc": "Seaside Yoga"}
+    ],
+    "Sunday": [
+      {"time": "7.00 - 8.00", "title": "Sunday Flow", "theme": "Gentle energy circulation", "level": "Open", "loc": "Seaside Yoga"},
+      {"time": "8.30 - 9.45", "title": "Vinyasa Crown", "theme": "Embodiment Intergration", "level": "Open", "loc": "Yoga Garden"},
+      {"time": "17.00 - 18.00", "title": "Sunset Yin Yang Flow", "theme": "Illuminate the Soma", "level": "Relax", "loc": "Seaside Yoga"},
+      {"time": "3.30 - 4.30 pm", "title": "Somatic Sound", "workshop": true, "price": "200k/*170k", "loc": "Seaside Yoga"}
+    ]
+  },
+  "workshops": [
+    {"title": "Cacao Ceremony", "when": "Wednesday at 6.15-7.30 pm", "loc": "Flowers and Fire Seaside Yoga", "price": "200,000 IDR", "resident": "170,000 IDR", "text": "An invitation to slow down, turn inward, and reconnect with yourself. In this ceremony, we’ll share a warm cup of cacao and create a gentle space for presence, reflection and connection. Through cacao, guided breathwork, meditation and journaling, we’ll take some time to pause from the outside world and listen to what is within.", "note": "No previous experience is needed. Simply come as you are."},
+    {"title": "Tension and Trauma Release", "when": "Thursday at 11.00-12.15 pm", "loc": "Flowers and Fire Seaside Yoga", "price": "200,000 IDR", "resident": "170,000 IDR", "text": "In this Tension and Trauma Releasing Exercises (TRE) workshop combined with Yin yoga, our focus will be on the hips, where we tend to store emotions, traumas, and tension. TRE safely triggers a natural reflex that causes shaking or vibrating, releasing muscular tension and stored emotions or traumas, thereby calming the nervous system."},
+    {"title": "Sound Healing & Therapeutic Touch : The Long Exhale", "when": "Thursday at 3.30-4.30 pm", "loc": "Flowers and Fire Seaside Yoga", "price": "250,000 IDR", "resident": "170,000 IDR", "text": "A one hour sound healing and gentle touch session, designed for deep rest. From medicine drumming, to rain sticks, to Tibetan bowls — live sound moves through the room, settling the nervous system into deep stillness.", "note": "All bodies welcome • No experience needed • Come as you are"},
+    {"title": "Nervous System Reset", "when": "Friday at 3.00-4.00 pm", "loc": "Flowers and Fire Seaside Yoga", "price": "200,000 IDR", "resident": "170,000 IDR", "text": "Yoga Nidra is a powerful guided meditation practice that invites deep rest, helping to soothe the nervous system and create space for healing, balance and renewal."},
+    {"title": "Ecstatic Dance", "when": "Saturday at 6.15-7.45 pm", "loc": "Flowers and Fire Seaside Yoga", "price": "200,000 IDR", "resident": "170,000 IDR", "text": "Experience the freedom of moving with yourself. A space where you can feel free and alive. Let the music guide your body and allow your movement to unfold naturally. There is no choreography. There is no right or wrong way to move."},
+    {"title": "Somatic Sound", "when": "Sunday at 3.30-4.30 pm", "loc": "Flowers and Fire Seaside Yoga", "price": "200,000 IDR", "resident": "170,000 IDR", "text": "A one hour session of gentle somatic movement followed by deep sound healing. We move to release tension, then rest while the sound settles the nervous system.", "note": "No experience needed · Come as you are"}
+  ],
+  "rooms": [
+    {"name": "Deluxe King (Lumbung) Bungalows with Garden View", "facts": "2 bungalows / 2 people per bungalow · 36 m²", "text": "Our 36 m² Deluxe King Bungalow has a veranda, garden views, semi-outdoor bathroom and a king size bed or two singles."},
+    {"name": "Large Deluxe King (Lumbung) Bungalow with Loft / Family Bungalow", "facts": "1 bungalow / 3 or 4 people per bungalow · 45 m²", "text": "Our 45 m² Large Deluxe King Bungalow is located next to our Mango Yoga Studio, and has a veranda, semi-outdoor bathroom and built-in loft. The lower area can be configured depending on your needs into a king size or two singles. The loft queen size bed would require bed sharing for double occupancy."},
+    {"name": "Deluxe Share/Family Room", "facts": "1 room / 4 people per room · 34 m²", "text": "Our 34 m² Share/Dormitory has an en-suite bathroom and offers a comfortable option for yogi’s and travellers who like to share and are on a budget. There is also the option to book the entire room (either four single beds, two single beds & one king bed or two king beds)."},
+    {"name": "Queen Rooms — The little queen behind the cafe", "facts": "2 room / 2 people per room · 20 m²", "text": "Our 20 m² Deluxe Queen Room offers a cosy and comfortable stay with mosquito nets and an en-suite indoor bathroom. The queen bed cannot be converted to 2 x twin beds so double occupancy in this room requires bed sharing. Please note that these room types are located just behind our café so they can get a little café noise and buzz during the day. All guests are supplied with high-quality earplugs though to reduce the impact of this noise."}
+  ],
+  "room_amenities": "Each room comes with an en-suite bathroom, hot water, A/C, fan, bedside lights, 100% Egyptian cotton sheets and microfiber pillow and duvet, wardrobe storage, workstation (bungalows only), natural toiletries, mini fridge, tea and coffee making facilities",
+  "stay_highlights": [["Internet", "WiFi is available in all areas and is free of charge"], ["Relax area", "Our two chill out zones offer indoor and outdoor seating with a plunge pool to lounge around in"], ["Library", "You can leave your heavy books at home. We offer a small library here with holiday reads and inspirational literature"], ["Food & Drink", "With delicious yet wholesome home-made breakfast included from our café, you will nourish both taste buds and body"]],
+  "stay_package_note": "If you are upgrading to an inclusive yoga stay package, your yoga, breakfast and lunch are already included in our prices so all you need to do is choose your room type!",
+  "rates_note": "No room rates published on the source site: 'Please email us at flowersandfireyoga@gmail.com for more information about rates and availability.'",
+  "menu_highlights_k_idr": [["Choose your own adventure breakfast", "2 Items 55 / 3 Items 70 / 4 Items 85"], ["Big vegan or veggie breakfast", "105"], ["Pancakes or crepes", "65"], ["Fruit salad + homemade granola", "60"], ["Paleo special", "70"], ["Sophia’s oatmeal", "75"], ["Scrambled tofu with toast", "70"]],
+  "menu_note": "Brunch served from 7am - 6.15pm. Last orders 6pm. Full text in raw/menu.txt; PDFs in original-assets/downloads/.",
+  "reviews": [
+    {"quote": "I came for a yoga class and found state-of-the-art facilities, a beautiful place. The yoga teacher Rachel was so happy and relaxed – great class, will be going again.", "name": "fbarber2018", "source": "TripAdvisor"},
+    {"quote": "Had the pleasure of a week on Gili Air and attending drop-in classes. Emily and Fish were so welcoming and the classes were truly amazing. Exactly what I was hoping for. Beautiful setting, quality teachers, heartfelt classes. Still thinking of the words of wisdom passed on and cannot wait to return.", "name": "Annemarie", "source": "Tripadvisor Review"},
+    {"quote": "I was recommended this place and so glad I gave it a try! Just wish I could have spent all of my yoga classes on Gili Air here. The venue is really nice – spacious and airy.", "name": "Shelfields", "source": "Tripadvisor", "condensed": true},
+    {"quote": "Everything was aesthetically pleasing and so comfortable—fans and air conditioning in all the rooms. The beds in the bungalows were comfortable and the pillows (for aficionados of good pillows) let me sink deep into sleep. Wonderful place.", "name": "David C", "source": "(source not named)"},
+    {"quote": "The place we’re staying at @flowersandfireyoga is amazing and they have vegan food cooked with passion and love (no exaggeration). Today I think I ate the best vegan sushi ever at their café.", "name": "Alexandra Andersson", "source": "Vegan & Health Advocate and foodblogger @fivesechealth"},
+    {"quote": "The staff were really fun and friendly... I really really recommend this place to stay 100%.", "name": "Jade", "source": "Booking.com"}
+  ],
+  "getting_here": {
+    "from_bali": "Fastboat from Padang Bai (most leave at around 9am, just under 2 hours to Gili Air). Shuttle pickup around 7am, 1.5 to 2 hours to Padang Bai. Fastboats also from Amed (about an hour). Agent: Gede, WhatsApp +62 821-4667-8384, pay cash on the day.",
+    "from_lombok": "Taxi from Lombok Praya International Airport to Bangsal (just under two hours) then a 15-minute boat ride. Agent: Ikbal, WhatsApp +62-823-4277-5358, pay cash on the day.",
+    "on_arrival": "From the harbour head up (north) the main street; we are about a five-minute walk up that street on the right-hand side (just before you get to the T-junction). Horse and cart from the harbour: IDR 150,000."
+  }
+}

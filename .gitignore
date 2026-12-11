@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+*.log
+.taste-skill
+.env*
+.vercel
+# audit, captures and source originals stay on this machine only
+docs/
+design-backups/
+shots/
